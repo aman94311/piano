@@ -1,0 +1,12 @@
+body{
+    height: 100%;
+    width: 100%;
+}
+#aman{
+    align-items: center;
+}
+.key{
+    height: 200px;
+    width: 43px;
+    margin-top: 150px;
+}
